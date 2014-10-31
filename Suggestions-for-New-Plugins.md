@@ -1,6 +1,7 @@
 # Geometry
 
 Using http://www.geogebra.org. To enable something like http://euclidthegame.org. GeoGebra is free and multi-platform dynamic mathematics software for all levels of education that joins geometry, algebra, tables, graphing, statistics and calculus in one easy-to-use package. It has received several educational software awards in Europe and the USA.
+
 See also: https://github.com/kasperpeulen/euclidthegame.
 
 # Admin
