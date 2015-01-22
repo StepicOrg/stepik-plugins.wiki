@@ -8,10 +8,6 @@ See also: https://github.com/kasperpeulen/euclidthegame.
 
 Using tty.js and LXC. See https://www.hackerleague.org/hackathons/jetbrains-edtech-hackathon/hacks/stepicadmin for details.
 
-# Matching
-
-Match each word with its correct definition.
-
 # Blockly Quiz
 
 A textarea, which generates JavaScript / Python from block diagrams drawn by the user.
