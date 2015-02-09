@@ -18,3 +18,11 @@ Example: https://blockly-demo.appspot.com/static/apps/maze/index.html
 > Blockly is designed to easily install into your web application. Users drag blocks around, Blockly generates code, your application does something with that code. From your application's point of view Blockly is just a textarea in which the user types syntactically perfect JavaScript, Python, Dart, or other language.
 
 > Blockly is 100% client-side, requiring no support from the server (unless one wants to use the cloud-storage or realtime collaboration features). There are no 3rd party dependencies (unless one wants to recompile the core). Everything is open source.
+
+# JSXGraph
+
+Interactive Geometry, plotting, visualization
+
+JSXGraph is a cross-browser library for interactive geometry, function plotting, charting, and data visualization in a web browser. It is implemented completely in JavaScript, does not rely on any other library, and uses SVG, VML, or canvas. JSXGraph is easy to embed and has a small footprint: less than 100 KByte if embedded in a web page. No plug-ins are required! Special care has been taken to optimize the performance.
+
+http://jsxgraph.uni-bayreuth.de/wp/
