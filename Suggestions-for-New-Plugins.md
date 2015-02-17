@@ -4,10 +4,6 @@ Using http://www.geogebra.org. To enable something like http://euclidthegame.org
 
 See also: https://github.com/kasperpeulen/euclidthegame.
 
-# Admin
-
-Using tty.js and LXC. See https://www.hackerleague.org/hackathons/jetbrains-edtech-hackathon/hacks/stepicadmin for details.
-
 # Blockly Quiz
 
 A textarea, which generates JavaScript / Python from block diagrams drawn by the user.
@@ -26,3 +22,7 @@ Interactive Geometry, plotting, visualization
 > JSXGraph is a cross-browser library for interactive geometry, function plotting, charting, and data visualization in a web browser. It is implemented completely in JavaScript, does not rely on any other library, and uses SVG, VML, or canvas. JSXGraph is easy to embed and has a small footprint: less than 100 KByte if embedded in a web page. No plug-ins are required! Special care has been taken to optimize the performance.
 
 http://jsxgraph.uni-bayreuth.de/wp/
+
+# Software Development Problem
+
+Better development experience.
