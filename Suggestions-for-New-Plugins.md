@@ -34,3 +34,15 @@ Project-based development experience with online IDE. Backend may be based on Li
 # Table Matching
 
 ![](http://i.stack.imgur.com/6QhsJ.png)
+
+# ImageMagick
+
+Check that student's image has specific properties, using http://www.imagemagick.org.
+
+# ffmpeg
+
+Check video settings using ffmpeg.
+
+# LaTeX
+
+Compile student's LaTeX code (with instructor's header/footer) server-side, compare with a desired PDF using [Hausdorff distance](http://en.wikipedia.org/wiki/Hausdorff_distance#Applications) or similar.
