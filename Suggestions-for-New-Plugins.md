@@ -25,4 +25,12 @@ http://jsxgraph.uni-bayreuth.de/wp/
 
 # Software Development Problem
 
-Better development experience.
+Project-based development experience with online IDE. Backend may be based on Linux challenge (admin quiz).
+
+# Unity Quiz 
+
+(see https://github.com/StepicOrg/stepic-plugins/pull/6)
+
+# Table Matching
+
+![](http://i.stack.imgur.com/6QhsJ.png)
