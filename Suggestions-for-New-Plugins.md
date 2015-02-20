@@ -23,7 +23,7 @@ Interactive Geometry, plotting, visualization
 
 http://jsxgraph.uni-bayreuth.de/wp/
 
-# Software Development Problem
+# Software Development (IDE) Problem
 
 Project-based development experience with online IDE. Backend may be based on Linux challenge (admin quiz).
 
