@@ -46,3 +46,7 @@ Check video settings using ffmpeg.
 # LaTeX
 
 Compile student's LaTeX code (with instructor's header/footer) server-side, compare with a desired PDF using [Hausdorff distance](http://en.wikipedia.org/wiki/Hausdorff_distance#Applications) or similar.
+
+# Schulte Table
+
+http://cepia.ru/speedreading/schulte/#online
