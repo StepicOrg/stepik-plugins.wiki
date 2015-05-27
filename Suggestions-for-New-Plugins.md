@@ -50,3 +50,9 @@ Compile student's LaTeX code (with instructor's header/footer) server-side, comp
 # Schulte Table
 
 http://cepia.ru/speedreading/schulte/#online
+
+# Skulpt
+
+Skulpt is an entirely in-browser implementation of Python. http://www.skulpt.org/
+
+Learner run her code in browser, then submit and check server-side like in the code challenge.
