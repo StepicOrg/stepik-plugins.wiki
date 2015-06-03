@@ -31,7 +31,7 @@ Project-based development experience with online IDE. Backend may be based on Li
 
 (see https://github.com/StepicOrg/stepic-plugins/pull/6)
 
-# Table Matching
+# [DONE] Table Matching
 
 ![](http://i.stack.imgur.com/6QhsJ.png)
 
